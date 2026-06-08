@@ -1,0 +1,11 @@
+{
+  "name": "hermes-nft-card-duel",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "start": "npx serve . -l 4173",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {}
+}

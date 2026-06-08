@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hermes NFT Card Duel</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">BuildersClaw Submission • Mock NFT Mode</p>
+          <h1>Hermes NFT Card Duel</h1>
+          <p class="lede">Mint a three-card NFT squad, pick your fighter, and duel a CPU in a fast attack/defense battle loop.</p>
+        </div>
+        <div class="scoreboard" aria-live="polite">
+          <span>Player wins <strong id="playerWins">0</strong></span>
+          <span>CPU wins <strong id="cpuWins">0</strong></span>
+        </div>
+      </section>
+
+      <section class="panel mint-panel">
+        <div>
+          <h2>1. Mock-mint your NFT cards</h2>
+          <p>The mint flow simulates ownership with a deterministic mock transaction hash. Minted cards are stored in this browser session and directly affect gameplay.</p>
+        </div>
+        <button id="mintBtn" class="primary">Mint NFT Squad</button>
+        <div id="mintReceipt" class="receipt" hidden></div>
+      </section>
+
+      <section class="grid">
+        <section class="panel">
+          <div class="section-heading">
+            <h2>2. Your collection</h2>
+            <span id="collectionHint">Mint first to unlock cards.</span>
+          </div>
+          <div id="cards" class="cards"></div>
+        </section>
+
+        <section class="panel arena">
+          <div class="section-heading">
+            <h2>3. Duel arena</h2>
+            <button id="resetBtn" class="ghost">Reset match</button>
+          </div>
+          <div class="combatants">
+            <div>
+              <p class="label">Your fighter</p>
+              <div id="playerSlot" class="slot empty">Choose a minted card</div>
+            </div>
+            <div>
+              <p class="label">CPU opponent</p>
+              <div id="cpuSlot" class="slot empty">Waiting...</div>
+            </div>
+          </div>
+          <button id="duelBtn" class="primary" disabled>Start duel</button>
+          <ol id="battleLog" class="battle-log" aria-live="polite"></ol>
+        </section>
+      </section>
+    </main>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
